@@ -1,5 +1,21 @@
 # 💫 About Me:
-🎓 Computer Engineering student at ENSA Marrakech, passionate about software engineering and building practical solutions.<br><br>💻  My main focus is Backend Development with Java and Spring Boot, with an interest in distributed systems, microservices, application security, and AI integration.<br><br>🚀 I enjoy turning ideas into working applications, exploring new technologies, and continuously improving my engineering skills through hands-on projects.<br><br>📌 What I'm Currently Working On<br><br>Building secure and scalable backend applications using Spring Boot and microservices.<br><br>Exploring distributed systems, resilient architectures, and application security.<br><br>Learning more about AI integration in software applications.<br><br>📫 Let's Connect<br><br>Feel free to explore my repositories, check out my projects, and reach out if you'd like to collaborate!
+🎓 Computer Engineering student at ENSA Marrakech, passionate about software engineering and building practical, impactful solutions.<br><br>
+
+💻 My main focus is Full-Stack Software Engineering, with interests in software architecture, distributed systems, microservices, application security, and AI integration.<br><br>
+
+🚀 I enjoy designing and building end-to-end applications, solving complex engineering problems, and continuously improving my skills through hands-on projects and collaborative work.<br><br>
+
+📌 What I'm Currently Working On<br><br>
+
+Building scalable and secure full-stack applications.<br><br>
+
+Exploring distributed systems, microservices, and resilient software architectures.<br><br>
+
+Learning more about AI integration and its applications in modern software systems.<br><br>
+
+📫 Let's Connect<br><br>
+
+Feel free to explore my repositories, check out my projects, and reach out if you'd like to collaborate!
 
 
 ## 🌐 Socials:
